@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="160" viewBox="0 0 380 160">
+  <rect width="380" height="160" rx="12" fill="#1a1b27" stroke="#2f334d" stroke-width="1" />
+  <text x="22" y="36" fill="#70a5fd" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">
+    Top Languages
+  </text>
+
+  
+  <rect x="22" y="54" width="336" height="10" rx="5" fill="#292e42" />
+  <rect x="22" y="54" width="168" height="10" rx="5" fill="#3178c6" />
+  <rect x="190" y="54" width="90" height="10" rx="5" fill="#00dc82" />
+  <rect x="280" y="54" width="48" height="10" rx="5" fill="#ff5d01" />
+  <rect x="328" y="54" width="30" height="10" rx="5" fill="#a855f7" />
+
+  
+  <circle cx="28" cy="92" r="5" fill="#3178c6" />
+  <text x="42" y="96" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="13">TypeScript</text>
+
+  <circle cx="195" cy="92" r="5" fill="#00dc82" />
+  <text x="209" y="96" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="13">Vue / Nuxt</text>
+
+  <circle cx="28" cy="122" r="5" fill="#ff5d01" />
+  <text x="42" y="126" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="13">Astro</text>
+
+  <circle cx="195" cy="122" r="5" fill="#a855f7" />
+  <text x="209" y="126" fill="#c0caf5" font-family="Segoe UI, Arial, sans-serif" font-size="13">Python / C++</text>
+</svg>
