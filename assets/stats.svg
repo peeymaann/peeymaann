@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="160" viewBox="0 0 460 160">
+  <rect width="460" height="160" rx="12" fill="#1a1b27" stroke="#2f334d" stroke-width="1" />
+  <text x="24" y="38" fill="#70a5fd" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">
+    peeymaann's GitHub Overview
+  </text>
+  <text x="24" y="72" fill="#a9b1d6" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+    Focus: AI Engineering · IoT · Mechanical Systems
+  </text>
+  <text x="24" y="102" fill="#a9b1d6" font-family="Segoe UI, Arial, sans-serif" font-size="14">
+    Stack: TypeScript · Nuxt · Astro · Supabase · Ollama
+  </text>
+  <text x="24" y="134" fill="#38bdf8" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    Status: Static fallback (no external rate limits)
+  </text>
+</svg>
